@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T08:35:12+00:00",
+ "generated_at": "2026-11-29T09:22:14+00:00",
  "excluded": "iConik não está incluído: o prédio tem armazém próprio.",
  "half_bath_note": "(*) Inclui meia casa de banho, sem chuveiro.",
  "linen_title": "Roupa de cama e toalhas",
@@ -218,7 +218,7 @@
        ]
       }
      ],
-     "building": "Barroka AQ"
+     "building": "Barroka"
     }
    ]
   },
@@ -798,7 +798,7 @@
        ]
       }
      ],
-     "building": "Ria Laço F"
+     "building": "Ria Laço"
     },
     {
      "key": "u-canal-g",
@@ -1482,7 +1482,7 @@
        ]
       }
      ],
-     "building": "Tomasias 23 A"
+     "building": "Tomasias"
     },
     {
      "key": "u-ruela-96",
@@ -1626,7 +1626,7 @@
        ]
       }
      ],
-     "building": "Ruela 96"
+     "building": "Ruela"
     },
     {
      "key": "u-gran-ria-e",
@@ -1756,7 +1756,7 @@
        ]
       }
      ],
-     "building": "Gran Ria E"
+     "building": "Gran Ria"
     },
     {
      "key": "u-greenview-d",
@@ -2917,7 +2917,7 @@
        ]
       }
      ],
-     "building": "White 405"
+     "building": "White"
     },
     {
      "key": "u-nb-life-v",
@@ -3054,7 +3054,7 @@
        ]
       }
      ],
-     "building": "NB Life V"
+     "building": "NB Life"
     },
     {
      "key": "u-square-b",
@@ -3202,7 +3202,7 @@
        ]
       }
      ],
-     "building": "Square B"
+     "building": "Square"
     },
     {
      "key": "u-blanc-7-2.3",
@@ -3350,7 +3350,7 @@
        ]
       }
      ],
-     "building": "Blanc 7 2.3"
+     "building": "Blanc 7"
     },
     {
      "key": "u-blanc-18-1.6-a",
@@ -3885,7 +3885,7 @@
        ]
       }
      ],
-     "building": "Blanc 28 2.10"
+     "building": "Blanc 28"
     }
    ]
   },
@@ -4036,7 +4036,7 @@
        ]
       }
      ],
-     "building": "DOCA 2 A 0.6"
+     "building": "DOCA 2"
     },
     {
      "key": "u-doca-1-a-1.2",
@@ -4180,7 +4180,7 @@
        ]
       }
      ],
-     "building": "DOCA 1 A 1.2"
+     "building": "DOCA 1"
     }
    ]
   },
@@ -4326,7 +4326,7 @@
        ]
       }
      ],
-     "building": "Vela Marina FF"
+     "building": "Vela Marina 270"
     }
    ]
   }
