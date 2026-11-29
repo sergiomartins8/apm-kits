@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T10:12:31+00:00",
+ "generated_at": "2026-11-29T08:35:12+00:00",
  "excluded": "iConik não está incluído: o prédio tem armazém próprio.",
  "half_bath_note": "(*) Inclui meia casa de banho, sem chuveiro.",
  "linen_title": "Roupa de cama e toalhas",
@@ -80,6 +80,150 @@
  "zones": [
   {
    "key": "kz-0",
+   "title": "Aveiro · Barrocas",
+   "short": "Barrocas",
+   "units": [
+    {
+     "key": "u-barroka-aq",
+     "name": "Barroka AQ",
+     "typology": "T3",
+     "wcs": "2.5*",
+     "guests": 6,
+     "half_bath": true,
+     "beds": [
+      {
+       "color": "preto",
+       "count": 3,
+       "label": "Cama King"
+      }
+     ],
+     "sofa": null,
+     "pillowcases": "2+2+2",
+     "dishwasher": true,
+     "tablecloth": "retangular",
+     "coffee": "Delta Q",
+     "linen": {
+      "columns": [
+       {
+        "color": "preto",
+        "count": 3,
+        "label": "Cama King"
+       }
+      ],
+      "rows": [
+       {
+        "label": "Lençol baixo",
+        "values": [
+         3
+        ]
+       },
+       {
+        "label": "Lençol cima",
+        "values": [
+         3
+        ]
+       },
+       {
+        "label": "Capa edredão",
+        "values": [
+         3
+        ]
+       },
+       {
+        "label": "Fronhas",
+        "values": [
+         6
+        ]
+       },
+       {
+        "label": "Toalhas grandes",
+        "values": [
+         6
+        ]
+       },
+       {
+        "label": "Toalhas pequenas",
+        "values": [
+         6
+        ]
+       }
+      ]
+     },
+     "lists": [
+      {
+       "title": "Casa de banho",
+       "rows": [
+        [
+         "Toalha pequena (wc)",
+         "3"
+        ],
+        [
+         "Tapete wc",
+         "2"
+        ],
+        [
+         "Saco do lixo wc",
+         "3"
+        ],
+        [
+         "Rolos de papel higiénico",
+         "6"
+        ]
+       ]
+      },
+      {
+       "title": "Cozinha e sala",
+       "rows": [
+        [
+         "Panos cozinha",
+         "2"
+        ],
+        [
+         "Pano multiusos",
+         "1"
+        ],
+        [
+         "Sacos do lixo cozinha",
+         "2"
+        ],
+        [
+         "Toalha de mesa retangular",
+         "1"
+        ]
+       ]
+      },
+      {
+       "title": "Kit consumíveis",
+       "rows": [
+        [
+         "Café Delta Q",
+         "6"
+        ],
+        [
+         "Chá",
+         "6"
+        ],
+        [
+         "Açúcar",
+         "6"
+        ],
+        [
+         "Pastilhas MLL",
+         "2"
+        ],
+        [
+         "Esfregão loiça",
+         "1"
+        ]
+       ]
+      }
+     ],
+     "building": "Barroka AQ"
+    }
+   ]
+  },
+  {
+   "key": "kz-1",
    "title": "Aveiro · Centro histórico",
    "short": "Centro histórico",
    "units": [
@@ -1929,7 +2073,7 @@
    ]
   },
   {
-   "key": "kz-1",
+   "key": "kz-2",
    "title": "Aveiro · Alboi",
    "short": "Alboi",
    "units": [
@@ -2075,7 +2219,7 @@
        ]
       }
      ],
-     "building": "Cais do Sal E"
+     "building": "Cais do Sal"
     },
     {
      "key": "u-cais-do-sal-j",
@@ -2219,12 +2363,12 @@
        ]
       }
      ],
-     "building": "Cais do Sal J"
+     "building": "Cais do Sal"
     }
    ]
   },
   {
-   "key": "kz-2",
+   "key": "kz-3",
    "title": "Aveiro · Teatro",
    "short": "Teatro",
    "units": [
@@ -2634,7 +2778,7 @@
    ]
   },
   {
-   "key": "kz-3",
+   "key": "kz-4",
    "title": "Aveiro · Avenida e Estação",
    "short": "Avenida e Estação",
    "units": [
@@ -2774,143 +2918,6 @@
       }
      ],
      "building": "White 405"
-    },
-    {
-     "key": "u-barroka-aq",
-     "name": "Barroka AQ",
-     "typology": "T3",
-     "wcs": "2.5*",
-     "guests": 6,
-     "half_bath": true,
-     "beds": [
-      {
-       "color": "vermelho",
-       "count": 3,
-       "label": "Cama Queen"
-      }
-     ],
-     "sofa": null,
-     "pillowcases": "2+2+2",
-     "dishwasher": true,
-     "tablecloth": "retangular",
-     "coffee": "Delta Q",
-     "linen": {
-      "columns": [
-       {
-        "color": "vermelho",
-        "count": 3,
-        "label": "Cama Queen"
-       }
-      ],
-      "rows": [
-       {
-        "label": "Lençol baixo",
-        "values": [
-         3
-        ]
-       },
-       {
-        "label": "Lençol cima",
-        "values": [
-         3
-        ]
-       },
-       {
-        "label": "Capa edredão",
-        "values": [
-         3
-        ]
-       },
-       {
-        "label": "Fronhas",
-        "values": [
-         6
-        ]
-       },
-       {
-        "label": "Toalhas grandes",
-        "values": [
-         6
-        ]
-       },
-       {
-        "label": "Toalhas pequenas",
-        "values": [
-         6
-        ]
-       }
-      ]
-     },
-     "lists": [
-      {
-       "title": "Casa de banho",
-       "rows": [
-        [
-         "Toalha pequena (wc)",
-         "3"
-        ],
-        [
-         "Tapete wc",
-         "2"
-        ],
-        [
-         "Saco do lixo wc",
-         "3"
-        ],
-        [
-         "Rolos de papel higiénico",
-         "6"
-        ]
-       ]
-      },
-      {
-       "title": "Cozinha e sala",
-       "rows": [
-        [
-         "Panos cozinha",
-         "2"
-        ],
-        [
-         "Pano multiusos",
-         "1"
-        ],
-        [
-         "Sacos do lixo cozinha",
-         "2"
-        ],
-        [
-         "Toalha de mesa retangular",
-         "1"
-        ]
-       ]
-      },
-      {
-       "title": "Kit consumíveis",
-       "rows": [
-        [
-         "Café Delta Q",
-         "6"
-        ],
-        [
-         "Chá",
-         "6"
-        ],
-        [
-         "Açúcar",
-         "6"
-        ],
-        [
-         "Pastilhas MLL",
-         "2"
-        ],
-        [
-         "Esfregão loiça",
-         "1"
-        ]
-       ]
-      }
-     ],
-     "building": "Barroka AQ"
     },
     {
      "key": "u-nb-life-v",
@@ -3883,7 +3890,7 @@
    ]
   },
   {
-   "key": "kz-4",
+   "key": "kz-5",
    "title": "Barra",
    "short": "Barra",
    "units": [
@@ -4178,7 +4185,7 @@
    ]
   },
   {
-   "key": "kz-5",
+   "key": "kz-6",
    "title": "Costa Nova",
    "short": "Costa Nova",
    "units": [
