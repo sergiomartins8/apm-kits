@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T12:09:58+00:00",
+ "generated_at": "2026-12-24T17:20:49+00:00",
  "excluded": "iConik não está incluído: o prédio tem armazém próprio.",
  "half_bath_note": "(*) Inclui meia casa de banho, sem chuveiro.",
  "linen_title": "Roupa de cama e toalhas",
@@ -1907,6 +1907,170 @@
      "building": "GreenView"
     },
     {
+     "key": "u-greenview-e",
+     "name": "GreenView E",
+     "typology": "T1 + 1 (duplex)",
+     "wcs": "2",
+     "guests": 5,
+     "half_bath": false,
+     "beds": [
+      {
+       "color": "vermelho",
+       "count": 1,
+       "label": "Cama Queen"
+      },
+      {
+       "color": "azul",
+       "count": 2,
+       "label": "Cama Single"
+      }
+     ],
+     "sofa": "azul",
+     "pillowcases": "4+1+1+2",
+     "dishwasher": true,
+     "tablecloth": "redonda",
+     "coffee": "Delta Q",
+     "linen": {
+      "columns": [
+       {
+        "color": "vermelho",
+        "count": 1,
+        "label": "Cama Queen"
+       },
+       {
+        "color": "azul",
+        "count": 2,
+        "label": "Cama Single"
+       },
+       {
+        "color": "azul",
+        "count": 1,
+        "label": "Sofá cama"
+       }
+      ],
+      "rows": [
+       {
+        "label": "Lençol baixo",
+        "values": [
+         1,
+         2,
+         0
+        ]
+       },
+       {
+        "label": "Lençol cima",
+        "values": [
+         1,
+         0,
+         1
+        ]
+       },
+       {
+        "label": "Capa edredão",
+        "values": [
+         1,
+         2,
+         1
+        ]
+       },
+       {
+        "label": "Fronhas",
+        "values": [
+         4,
+         2,
+         2
+        ]
+       },
+       {
+        "label": "Toalhas grandes",
+        "values": [
+         2,
+         2,
+         1
+        ]
+       },
+       {
+        "label": "Toalhas pequenas",
+        "values": [
+         2,
+         2,
+         1
+        ]
+       }
+      ]
+     },
+     "lists": [
+      {
+       "title": "Casa de banho",
+       "rows": [
+        [
+         "Toalha pequena (wc)",
+         "2"
+        ],
+        [
+         "Tapete wc",
+         "2"
+        ],
+        [
+         "Saco do lixo wc",
+         "2"
+        ],
+        [
+         "Rolos de papel higiénico",
+         "4"
+        ]
+       ]
+      },
+      {
+       "title": "Cozinha e sala",
+       "rows": [
+        [
+         "Panos cozinha",
+         "2"
+        ],
+        [
+         "Pano multiusos",
+         "1"
+        ],
+        [
+         "Sacos do lixo cozinha",
+         "2"
+        ],
+        [
+         "Toalha de mesa redonda",
+         "1"
+        ]
+       ]
+      },
+      {
+       "title": "Kit consumíveis",
+       "rows": [
+        [
+         "Café Delta Q",
+         "5"
+        ],
+        [
+         "Chá",
+         "5"
+        ],
+        [
+         "Açúcar",
+         "5"
+        ],
+        [
+         "Pastilhas MLL",
+         "2"
+        ],
+        [
+         "Esfregão loiça",
+         "1"
+        ]
+       ]
+      }
+     ],
+     "building": "GreenView"
+    },
+    {
      "key": "u-greenview-f",
      "name": "GreenView F",
      "typology": "T1 + 1 (duplex)",
@@ -3055,154 +3219,6 @@
       }
      ],
      "building": "NB Life"
-    },
-    {
-     "key": "u-square-b",
-     "name": "Square B",
-     "typology": "T1",
-     "wcs": "1",
-     "guests": 4,
-     "half_bath": false,
-     "beds": [
-      {
-       "color": "preto",
-       "count": 1,
-       "label": "Cama King"
-      }
-     ],
-     "sofa": "vermelho",
-     "pillowcases": "4+2",
-     "dishwasher": true,
-     "tablecloth": "redonda",
-     "coffee": "Delta Q",
-     "linen": {
-      "columns": [
-       {
-        "color": "preto",
-        "count": 1,
-        "label": "Cama King"
-       },
-       {
-        "color": "vermelho",
-        "count": 1,
-        "label": "Sofá cama"
-       }
-      ],
-      "rows": [
-       {
-        "label": "Lençol baixo",
-        "values": [
-         1,
-         0
-        ]
-       },
-       {
-        "label": "Lençol cima",
-        "values": [
-         1,
-         1
-        ]
-       },
-       {
-        "label": "Capa edredão",
-        "values": [
-         1,
-         1
-        ]
-       },
-       {
-        "label": "Fronhas",
-        "values": [
-         4,
-         2
-        ]
-       },
-       {
-        "label": "Toalhas grandes",
-        "values": [
-         2,
-         2
-        ]
-       },
-       {
-        "label": "Toalhas pequenas",
-        "values": [
-         2,
-         2
-        ]
-       }
-      ]
-     },
-     "lists": [
-      {
-       "title": "Casa de banho",
-       "rows": [
-        [
-         "Toalha pequena (wc)",
-         "1"
-        ],
-        [
-         "Tapete wc",
-         "1"
-        ],
-        [
-         "Saco do lixo wc",
-         "1"
-        ],
-        [
-         "Rolos de papel higiénico",
-         "2"
-        ]
-       ]
-      },
-      {
-       "title": "Cozinha e sala",
-       "rows": [
-        [
-         "Panos cozinha",
-         "2"
-        ],
-        [
-         "Pano multiusos",
-         "1"
-        ],
-        [
-         "Sacos do lixo cozinha",
-         "2"
-        ],
-        [
-         "Toalha de mesa redonda",
-         "1"
-        ]
-       ]
-      },
-      {
-       "title": "Kit consumíveis",
-       "rows": [
-        [
-         "Café Delta Q",
-         "4"
-        ],
-        [
-         "Chá",
-         "4"
-        ],
-        [
-         "Açúcar",
-         "4"
-        ],
-        [
-         "Pastilhas MLL",
-         "2"
-        ],
-        [
-         "Esfregão loiça",
-         "1"
-        ]
-       ]
-      }
-     ],
-     "building": "Square"
     },
     {
      "key": "u-blanc-7-2.3",
